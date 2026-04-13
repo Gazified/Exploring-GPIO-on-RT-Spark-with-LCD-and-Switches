@@ -1,0 +1,15 @@
+../Core/Src/main.c:65:9:switch_Up	1
+../Core/Src/main.c:66:9:switch_Down	1
+../Core/Src/main.c:67:9:switch_Left	1
+../Core/Src/main.c:68:9:switch_Right	1
+../Core/Src/main.c:69:9:switch_Center	1
+../Core/Src/main.c:72:6:RGBLED_Config	1
+../Core/Src/main.c:79:6:ToggleLEDS	1
+../Core/Src/main.c:84:6:print_switches	6
+../Core/Src/main.c:104:5:main	1
+../Core/Src/main.c:160:6:SystemClock_Config	3
+../Core/Src/main.c:202:13:MX_GPIO_Init	1
+../Core/Src/main.c:241:13:MX_FSMC_Init	2
+../Core/Src/main.c:296:6:MY_GPIO_Init	1
+../Core/Src/main.c:307:6:MY_LEDS_Init	1
+../Core/Src/main.c:331:6:Error_Handler	1
